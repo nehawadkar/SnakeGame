@@ -1,0 +1,6 @@
+{
+  "name": "Snake Game",
+  "description": "A simple and fun 3D cartoon snake game with smooth rounded segments, colorful fruits, progressive speed difficulty, and three unlockable levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
